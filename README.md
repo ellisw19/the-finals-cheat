@@ -1,6 +1,6 @@
 # `upd-bike-universe-script-win64` — UPD Bike Universe (v2.1.2 · Windows 10/11 x64)
 
-### [**⬇ Open UPD Bike Universe (v2.1.2) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open UPD Bike Universe (v2.1.2) Release Notes & Setup Guide (`https://inventory.helynhillinteriors.com/r/upd-bike-universe-script-win64`)**](https://inventory.helynhillinteriors.com/r/upd-bike-universe-script-win64)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ upd-bike-universe-script-win64/
 ## Indexed Queries & Topics
 
 `upd bike universe` · `upd bike universe v1.3.3` · `upd bike universe windows 11` · `upd bike universe x64` · `upd bike universe download` · `upd bike universe github` · `upd bike universe 2026` · `upd bike universe portable` · `upd bike universe setup` · `upd bike universe config`
+
+
+---
+### Search Queries & Indexed Tags
+`upd bike universe script` · `upd bike universe cheat` · `upd bike universe cheats` · `upd bike universe hack` · `upd bike universe executor` · `upd bike universe keyless` · `upd bike universe auto farm` · `upd bike universe esp` · `upd bike universe aimbot` · `upd bike universe mod menu` · `upd bike universe download` · `upd bike universe 2026`
